@@ -13,7 +13,7 @@ Here you will find the [Plugin Feature Doucumentation](Plugin_Features.md)
 | [Papermodel Generator](https://github.com/KIT-IAI/SDM_Plugin_Papermodel) | Generation of paper models for individual CityGML buildings | C++ |
 | [Glaser Calc](https://github.com/KIT-IAI/SDM_Plugin_GlaserCalc) | Calculation of the Glaser diagram for individual IFC building elements | C++ |
 | [Print 3D Model](https://github.com/KIT-IAI/SDM_Plugin_Print3DModel) | Preparation and checking of IFC models for 3D printing | C++ |
-| [EnergyADE Enrichment](https://github.com/KIT-IAI/SDM_Plugin_EnergyADE_Enrichment) | Enrichment of CityGML building models for thermal simulation through the use of EnergyADE, using the [NaiS database](https://github.com/KIT-IAI/SDM_NaiS-DB) | C# |
+| [EnergyADE Enrichment](https://github.com/KIT-IAI/SDM_Plugin_EnergyADE_Enrichment) | Enrichment of CityGML building models for thermal simulation through the use of EnergyADE, using the [NaiS database](https://github.com/KIT-IAI/SDM_NaiS-DB) | C++ / C# |
 | [IfcTruss](https://github.com/KIT-IAI/SDM_Plugin_IfcTruss) | Python plugin for the calculation of trusses based on IFC structural analysis elements | Python |
 | [OSM BuildingCreator LoD1](https://github.com/KIT-IAI/SDM_Plugin_OSM_BuildingCreator_LoD1) | Creating 3D CityGML buildings LoD1 based on OpenStreetMap (OSM) | C++ |
 | [OSM BuildingCreator](https://github.com/KIT-IAI/SDM_Plugin_OSM_BuildingCreator) | Creating 3D CityGML buildings LoD2 based on OpenStreetMap (OSM) | C++ |
