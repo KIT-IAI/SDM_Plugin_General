@@ -26,6 +26,7 @@ Here you will find the [Plugin Feature Doucumentation](Plugin_Features.md)
 | [OSM4UBEM_Analyzer](https://github.com/KIT-IAI/SDM_Plugin_OSM4UBEM_Analyzer) | Analysis of OSM building data for use in thermal building simulation | C++ |
 | [EnergyPlus FMU Export](https://github.com/KIT-IAI/SDM_Plugin_EnergyPlus_FMU_Export) | Export of CityGML EnergyADE building models as EnergyPlus Functional Mock-up Unit | C++ |
 | [CityGML Building Property Editor](https://github.com/KIT-IAI/SDM_Plugin_Building_Property_Editor) | Python plugin for editing the properties of CityGML buildings or building parts | Python |
+| MCP Server Plugin (under development) | Provides AI assistants with access to building models and object properties via the Model Context Protocol (MCP) | C++ |
 
 ## Plugin installation
 
